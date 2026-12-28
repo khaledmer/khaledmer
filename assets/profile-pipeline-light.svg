@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1520" height="280" viewBox="0 0 1520 280" role="img" aria-labelledby="title" aria-label="XML dataset input, AraT5 question generation, and AraElectra relevance evaluation">
+  <title id="title">XML dataset input, AraT5 question generation, and AraElectra relevance evaluation</title>
+  <rect width="1520" height="280" rx="24" fill="#FFFFFF"/>
+  <path d="M1 279.5h1518" stroke="#D9E2EC"/>
+  <g fill="none" stroke="#2463EB" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="112" y="76" width="244" height="128" rx="18" stroke="#9BB8E9" stroke-width="3"/>
+    <path d="M154 116h118M154 140h158M154 164h92" stroke-width="10" opacity=".75"/>
+    <path d="M356 140h190" stroke-width="4" opacity=".65"/>
+    <path d="m532 126 15 14-15 14" stroke-width="4"/>
+    <path d="M547 140h84" stroke-width="4" opacity=".65"/>
+    <rect x="631" y="57" width="258" height="166" rx="24" stroke="#2463EB" stroke-width="3"/>
+    <path d="M688 105 756 140 688 175M832 105 764 140 832 175M756 140h8" stroke-width="5"/>
+    <circle cx="688" cy="105" r="9" fill="#2463EB" stroke="none"/>
+    <circle cx="688" cy="175" r="9" fill="#2463EB" stroke="none"/>
+    <circle cx="756" cy="140" r="10" fill="#6B9CFF" stroke="none"/>
+    <circle cx="832" cy="105" r="9" fill="#2463EB" stroke="none"/>
+    <circle cx="832" cy="175" r="9" fill="#2463EB" stroke="none"/>
+    <path d="M889 140h190" stroke-width="4" opacity=".65"/>
+    <path d="m1065 126 15 14-15 14" stroke-width="4"/>
+    <path d="M1080 140h84" stroke-width="4" opacity=".65"/>
+    <rect x="1164" y="76" width="244" height="128" rx="18" stroke="#9BB8E9" stroke-width="3"/>
+    <path d="M1204 173h26v-22h26v-20h26v-21h26v-17h26" stroke-width="9" opacity=".85"/>
+    <path d="M1204 185h182" stroke="#9BB8E9" stroke-width="3"/>
+  </g>
+</svg>
