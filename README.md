@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile-pipeline-dark.svg">
-  <img src="assets/profile-pipeline-light.svg" width="100%" alt="A visual of the PFE-AQG workflow: an XML dataset flows through AraT5 question generation and AraElectra relevance evaluation.">
+  <img src="assets/profile-pipeline-light.svg" width="1520" height="280" alt="A visual of the PFE-AQG workflow: an XML dataset flows through AraT5 question generation and AraElectra relevance evaluation.">
 </picture>
 
 <h1 align="center">Abdelatif (Khaled)</h1>
