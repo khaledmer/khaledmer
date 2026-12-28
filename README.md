@@ -1,30 +1,40 @@
-# Hi there, I'm Abdelatif (Khaled) 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-pipeline-dark.svg">
+  <img src="assets/profile-pipeline-light.svg" width="100%" alt="A visual of the PFE-AQG workflow: an XML dataset flows through AraT5 question generation and AraElectra relevance evaluation.">
+</picture>
 
-Computer Science Student specializing in High-Performance Computing (HPC) & Distributed Systems at USTHB. I build scalable backends, parallelized systems, and responsive modern web applications.
+<h1 align="center">Abdelatif (Khaled)</h1>
 
----
+<p align="center">
+  High-Performance Computing (HPC) Master's student at USTHB
+  <br>
+  Focused on distributed systems, AI infrastructure, and cloud computing.
+</p>
 
-### 🔭 Currently Working On
-* **Teaching Platform Team Project**  
-  Engineering a collaborative educational platform for the English Speakers Club ESC. Setting up repository architecture, strict GitHub branch protection rules, pull request workflows, and automated pipeline integration for structured team development.
-
----
-
-### 💻 Core Tech Stack
-* **Languages:** C, Go, Python, TypeScript, JavaScript, SQL (PostgreSQL, SQLite)
-* **Parallel & Distributed Computing:** MPI, OpenMP, Hadoop HDFS, MapReduce, Apache Flume, Hive
-* **Frontend:** React, Vite, Tailwind CSS
-* **Backend:** Node.js, Express.js, Flask
-* **Tools & Infrastructure:** Docker, Git/GitHub, Linux, TablePlus, VS Code
-
----
-
-### 🛠️ Key Recent Projects
-* **Offline-First Gym Management CRM:** React, TypeScript, Vite, and Tailwind CSS web app featuring local storage persistence, client analytics, and dark mode interface.
-* **MPI Web Server Interface:** Parallel computing server built with MPI, C, and Flask to run distributed algorithms.
-* **Automated Grading & Portal System:** Node.js, Express, and PostgreSQL backend supporting PDF generation and dynamic teacher workflows.
+<p align="center">
+  <a href="https://www.linkedin.com/in/merbouche-abdelatif-3101a9245/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/khaledmer/PFE-AQG">Featured project</a>
+</p>
 
 ---
 
-### 📫 Connect With Me
-* **LinkedIn:** https://www.linkedin.com/in/merbouche-abdelatif-3101a9245/
+## Building at the intersection of AI and systems
+
+I want to build practical systems that connect AI with the infrastructure it depends on, from distributed computing to cloud platforms.
+
+Open to internships and professional opportunities in HPC, distributed systems, and AI infrastructure.
+
+## Featured project
+
+### Automatic Question Generation for Arabic Educational Texts
+
+An Arabic educational question-generation system built with AraT5, an XML-based dataset, and AraElectra for question relevance evaluation.
+
+Completed solo as my Bachelor's final-year project. I handled the project architecture, data processing, model integration, experimentation, and evaluation.
+
+[View the source](https://github.com/khaledmer/PFE-AQG)
+
+## Areas of focus
+
+High-Performance Computing · Distributed Systems · AI Infrastructure · Cloud Computing
