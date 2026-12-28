@@ -1,40 +1,64 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-pipeline-dark.svg">
-  <img src="assets/profile-pipeline-light.svg" width="1520" height="280" alt="A visual of the PFE-AQG workflow: an XML dataset flows through AraT5 question generation and AraElectra relevance evaluation.">
-</picture>
+![Profile banner](assets/profile-pipeline-light.svg)
 
 <h1 align="center">Abdelatif (Khaled)</h1>
 
 <p align="center">
-  High-Performance Computing (HPC) Master's student at USTHB
+  Software Developer · HPC Master's Student at USTHB
   <br>
-  Focused on distributed systems, AI infrastructure, and cloud computing.
+  Interested in backend engineering, distributed systems, and high-performance computing.
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/merbouche-abdelatif-3101a9245/">LinkedIn</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/khaledmer/PFE-AQG">Featured project</a>
+  <a href="https://github.com/khaledmer">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/khaledmer/PFE-AQG">Featured Project</a>
 </p>
 
 ---
 
-## Building at the intersection of AI and systems
+## About
 
-I want to build practical systems that connect AI with the infrastructure it depends on, from distributed computing to cloud platforms.
+I'm a Computer Science graduate currently pursuing a Master's degree in High-Performance Computing (HPC) at USTHB.
 
-Open to internships and professional opportunities in HPC, distributed systems, and AI infrastructure.
+My interests lie in building practical software, designing backend systems, and understanding the infrastructure that makes applications scalable and efficient.
 
-## Featured project
+I enjoy working across different layers of software engineering, from application development and data processing to distributed computing and performance optimization.
+
+Currently exploring the intersection of software engineering, systems, and computing infrastructure.
+
+**Open to:** Software development opportunities, internships, and collaborations in backend engineering, distributed systems, and HPC.
+
+---
+
+## Featured Project
 
 ### Automatic Question Generation for Arabic Educational Texts
 
-An Arabic educational question-generation system built with AraT5, an XML-based dataset, and AraElectra for question relevance evaluation.
+An NLP system designed to automatically generate educational questions from Arabic texts.
 
-Completed solo as my Bachelor's final-year project. I handled the project architecture, data processing, model integration, experimentation, and evaluation.
+**Technical highlights:**
+- AraT5 for Arabic question generation.
+- XML-based educational dataset and data processing pipeline.
+- AraElectra for question relevance evaluation.
+- Model integration, experimentation, and evaluation.
 
-[View the source](https://github.com/khaledmer/PFE-AQG)
+Completed independently as my Bachelor's final-year project, covering the project architecture, data preparation, model integration, experimentation, and evaluation.
 
-## Areas of focus
+[Explore the repository →](https://github.com/khaledmer/PFE-AQG)
 
-High-Performance Computing · Distributed Systems · AI Infrastructure · Cloud Computing
+---
+
+## Technical Interests
+
+- **Software Engineering:** Backend development, full-stack applications, APIs.
+- **Systems:** Distributed systems, operating systems, performance engineering.
+- **Computing:** High-performance computing, parallel computing.
+- **AI:** Machine learning, NLP, AI infrastructure.
+
+---
+
+<p align="center">
+  Building, learning, and improving — one project at a time.
+</p>
